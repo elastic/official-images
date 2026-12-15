@@ -10,44 +10,64 @@ GitRepo: https://github.com/SonarSource/docker-sonarqube.git
 Architectures: amd64, arm64v8
 Builder: buildkit
 
-Tags: 2026.5.6-developer, 2026.5-developer, developer, 2026.5-lta-developer
+Tags: 2026.6.0-developer, 2026.6-developer, developer
 Directory: commercial-editions/developer
-GitCommit: d88f780f20fe775e6044caa7695d6176a13da294
-GitFetch: refs/heads/release/2026.5
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
 
-Tags: 2026.5.6-enterprise, 2026.5-enterprise, enterprise, 2026.5-lta-enterprise
+Tags: 2026.6.0-enterprise, 2026.6-enterprise, enterprise
 Directory: commercial-editions/enterprise
-GitCommit: d88f780f20fe775e6044caa7695d6176a13da294
-GitFetch: refs/heads/release/2026.5
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
 
-Tags: 2026.5.6-datacenter-app, 2026.5-datacenter-app, datacenter-app, 2026.5-lta-datacenter-app
+Tags: 2026.6.0-datacenter-app, 2026.6-datacenter-app, datacenter-app
 Directory: commercial-editions/datacenter/app
-GitCommit: d88f780f20fe775e6044caa7695d6176a13da294
-GitFetch: refs/heads/release/2026.5
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
 
-Tags: 2026.5.6-datacenter-search, 2026.5-datacenter-search, datacenter-search, 2026.5-lta-datacenter-search
+Tags: 2026.6.0-datacenter-search, 2026.6-datacenter-search, datacenter-search
 Directory: commercial-editions/datacenter/search
-GitCommit: d88f780f20fe775e6044caa7695d6176a13da294
-GitFetch: refs/heads/release/2026.5
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
 
-Tags: 2026.1.9-developer, 2026.1-developer, 2026-lta-developer
+Tags: 2026.5.7-developer, 2026.5-developer, 2026.5-lta-developer
 Directory: commercial-editions/developer
-GitCommit: 74e38c75d9dc596a1f426eaba9b68e83ceed2e2a
-GitFetch: refs/heads/release/2026.1
+GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
+GitFetch: refs/heads/release/2026.5
 
-Tags: 2026.1.9-enterprise, 2026.1-enterprise, 2026-lta-enterprise
+Tags: 2026.5.7-enterprise, 2026.5-enterprise, 2026.5-lta-enterprise
 Directory: commercial-editions/enterprise
-GitCommit: 74e38c75d9dc596a1f426eaba9b68e83ceed2e2a
-GitFetch: refs/heads/release/2026.1
+GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
+GitFetch: refs/heads/release/2026.5
 
-Tags: 2026.1.9-datacenter-app, 2026.1-datacenter-app, 2026-lta-datacenter-app
+Tags: 2026.5.7-datacenter-app, 2026.5-datacenter-app, 2026.5-lta-datacenter-app
 Directory: commercial-editions/datacenter/app
-GitCommit: 74e38c75d9dc596a1f426eaba9b68e83ceed2e2a
+GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
+GitFetch: refs/heads/release/2026.5
+
+Tags: 2026.5.7-datacenter-search, 2026.5-datacenter-search, 2026.5-lta-datacenter-search
+Directory: commercial-editions/datacenter/search
+GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
+GitFetch: refs/heads/release/2026.5
+
+Tags: 2026.1.10-developer, 2026.1-developer, 2026-lta-developer
+Directory: commercial-editions/developer
+GitCommit: a8a2f79216506144b3b644834d54668a0bd037bf
 GitFetch: refs/heads/release/2026.1
 
-Tags: 2026.1.9-datacenter-search, 2026.1-datacenter-search, 2026-lta-datacenter-search
+Tags: 2026.1.10-enterprise, 2026.1-enterprise, 2026-lta-enterprise
+Directory: commercial-editions/enterprise
+GitCommit: a8a2f79216506144b3b644834d54668a0bd037bf
+GitFetch: refs/heads/release/2026.1
+
+Tags: 2026.1.10-datacenter-app, 2026.1-datacenter-app, 2026-lta-datacenter-app
+Directory: commercial-editions/datacenter/app
+GitCommit: a8a2f79216506144b3b644834d54668a0bd037bf
+GitFetch: refs/heads/release/2026.1
+
+Tags: 2026.1.10-datacenter-search, 2026.1-datacenter-search, 2026-lta-datacenter-search
 Directory: commercial-editions/datacenter/search
-GitCommit: 74e38c75d9dc596a1f426eaba9b68e83ceed2e2a
+GitCommit: a8a2f79216506144b3b644834d54668a0bd037bf
 GitFetch: refs/heads/release/2026.1
 
 Tags: 2025.4.12-developer, 2025.4-developer, 2025.4-lta-developer
@@ -70,7 +90,7 @@ Directory: commercial-editions/datacenter/search
 GitCommit: fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b
 GitFetch: refs/heads/release/2025.4
 
-Tags: 26.11.0.134175-community, community, latest
+Tags: 26.12.0.136340-community, community, latest
 Directory: community-build
-GitCommit: fa565e45fe6569f4a0326d2d6731e847ceae15c4
+GitCommit: fd297dceaabbb8b3fc0981a9cf41d49ecdd27681
 GitFetch: refs/heads/master
