@@ -3,17 +3,17 @@ GitRepo: https://github.com/elastic/dockerfiles.git
 Directory: kibana
 Builder: buildkit
 
-Tags: 8.19.26
+Tags: 8.19.27
 Architectures: amd64, arm64v8
 GitFetch: refs/heads/8.19
-GitCommit: 22204e26db12bcbff1e065802ebee56596c4e5a9
+GitCommit: 6704cf9e6bf3ab08101be5324a13a0f6f206d62b
 
-Tags: 9.4.10
-Architectures: amd64, arm64v8
-GitFetch: refs/heads/9.4
-GitCommit: e4976750e5ec36dba7766f18bbc4075e09a42e35
-
-Tags: 9.5.7
+Tags: 9.5.8
 Architectures: amd64, arm64v8
 GitFetch: refs/heads/9.5
-GitCommit: b9742ef0ae5f20c1db11a085dddbbc8c0dfce48a
+GitCommit: 271bce7b82f3e43a50c08dcb75318ff7616c4536
+
+Tags: 9.6.0
+Architectures: amd64, arm64v8
+GitFetch: refs/heads/9.6
+GitCommit: d4f36f6f680728df7b29b71962436aaf421b8d5f
